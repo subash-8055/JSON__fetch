@@ -1,0 +1,13 @@
+table {
+  width: 80%;
+  margin: 20px auto;
+  border: 2px solid #511111;
+  border-collapse: collapse;
+  text-align: center;
+  text-transform: capitalize;
+}
+table tr th,
+table tr td {
+  padding: 10px;
+  border: 1px solid #5f0de3;
+}
